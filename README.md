@@ -5,6 +5,10 @@ Teaching module for INT6064 Coding and Computational Thinking, Secondary 3–4 (
 
 **Runs on any machine with Python 3.9 or later. Nothing to install.**
 
+> Read the [descriptive paragraph and teacher notes](DESCRIPTIVE_PARAGRAPH.md) for the
+> pedagogical rationale, the learning objectives, and where each computational thinking
+> concept lives in this codebase.
+
 ---
 
 ## Run it
