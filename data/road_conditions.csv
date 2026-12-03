@@ -1,0 +1,5 @@
+﻿condition_key,label,mu,typical_use
+dry_asphalt,Dry asphalt,0.80,Summer / dry / good tread
+wet_asphalt,Wet asphalt,0.50,After rain / water film
+snow,Packed snow,0.30,Compacted snow / winter tyres
+ice,Ice,0.15,Black ice / reduced control

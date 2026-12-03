@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="460" viewBox="0 0 760 460" font-family="Helvetica, Arial, sans-serif">
+<rect width="760" height="460" fill="#FFFFFF"/>
+<text x="78" y="22" font-size="15" font-weight="700" fill="#16202B">Stopping distance by speed and road surface</text>
+<line x1="78" y1="398.0" x2="736" y2="398.0" stroke="#E3E7EC" stroke-width="1"/>
+<text x="68" y="402.0" font-size="11" fill="#5A6672" text-anchor="end">0</text>
+<line x1="78" y1="384.5" x2="736" y2="384.5" stroke="#E3E7EC" stroke-width="1"/>
+<text x="68" y="388.5" font-size="11" fill="#5A6672" text-anchor="end">20</text>
+<line x1="78" y1="371.0" x2="736" y2="371.0" stroke="#E3E7EC" stroke-width="1"/>
+<text x="68" y="375.0" font-size="11" fill="#5A6672" text-anchor="end">40</text>
+<line x1="78" y1="357.6" x2="736" y2="357.6" stroke="#E3E7EC" stroke-width="1"/>
+<text x="68" y="361.6" font-size="11" fill="#5A6672" text-anchor="end">60</text>
+<line x1="78" y1="344.1" x2="736" y2="344.1" stroke="#E3E7EC" stroke-width="1"/>
+<text x="68" y="348.1" font-size="11" fill="#5A6672" text-anchor="end">80</text>
+<line x1="78" y1="330.6" x2="736" y2="330.6" stroke="#E3E7EC" stroke-width="1"/>
+<text x="68" y="334.6" font-size="11" fill="#5A6672" text-anchor="end">100</text>
+<line x1="78" y1="317.1" x2="736" y2="317.1" stroke="#E3E7EC" stroke-width="1"/>
+<text x="68" y="321.1" font-size="11" fill="#5A6672" text-anchor="end">120</text>
+<line x1="78" y1="303.6" x2="736" y2="303.6" stroke="#E3E7EC" stroke-width="1"/>
+<text x="68" y="307.6" font-size="11" fill="#5A6672" text-anchor="end">140</text>
+<line x1="78" y1="290.1" x2="736" y2="290.1" stroke="#E3E7EC" stroke-width="1"/>
+<text x="68" y="294.1" font-size="11" fill="#5A6672" text-anchor="end">160</text>
+<line x1="78" y1="276.7" x2="736" y2="276.7" stroke="#E3E7EC" stroke-width="1"/>
+<text x="68" y="280.7" font-size="11" fill="#5A6672" text-anchor="end">180</text>
+<line x1="78" y1="263.2" x2="736" y2="263.2" stroke="#E3E7EC" stroke-width="1"/>
+<text x="68" y="267.2" font-size="11" fill="#5A6672" text-anchor="end">200</text>
+<line x1="78" y1="249.7" x2="736" y2="249.7" stroke="#E3E7EC" stroke-width="1"/>
+<text x="68" y="253.7" font-size="11" fill="#5A6672" text-anchor="end">220</text>
+<line x1="78" y1="236.2" x2="736" y2="236.2" stroke="#E3E7EC" stroke-width="1"/>
+<text x="68" y="240.2" font-size="11" fill="#5A6672" text-anchor="end">240</text>
+<line x1="78" y1="222.7" x2="736" y2="222.7" stroke="#E3E7EC" stroke-width="1"/>
+<text x="68" y="226.7" font-size="11" fill="#5A6672" text-anchor="end">260</text>
+<line x1="78" y1="209.3" x2="736" y2="209.3" stroke="#E3E7EC" stroke-width="1"/>
+<text x="68" y="213.3" font-size="11" fill="#5A6672" text-anchor="end">280</text>
+<line x1="78" y1="195.8" x2="736" y2="195.8" stroke="#E3E7EC" stroke-width="1"/>
+<text x="68" y="199.8" font-size="11" fill="#5A6672" text-anchor="end">300</text>
+<line x1="78" y1="182.3" x2="736" y2="182.3" stroke="#E3E7EC" stroke-width="1"/>
+<text x="68" y="186.3" font-size="11" fill="#5A6672" text-anchor="end">320</text>
+<line x1="78" y1="168.8" x2="736" y2="168.8" stroke="#E3E7EC" stroke-width="1"/>
+<text x="68" y="172.8" font-size="11" fill="#5A6672" text-anchor="end">340</text>
+<line x1="78" y1="155.3" x2="736" y2="155.3" stroke="#E3E7EC" stroke-width="1"/>
+<text x="68" y="159.3" font-size="11" fill="#5A6672" text-anchor="end">360</text>
+<line x1="78" y1="141.9" x2="736" y2="141.9" stroke="#E3E7EC" stroke-width="1"/>
+<text x="68" y="145.9" font-size="11" fill="#5A6672" text-anchor="end">380</text>
+<line x1="78" y1="128.4" x2="736" y2="128.4" stroke="#E3E7EC" stroke-width="1"/>
+<text x="68" y="132.4" font-size="11" fill="#5A6672" text-anchor="end">400</text>
+<line x1="78" y1="114.9" x2="736" y2="114.9" stroke="#E3E7EC" stroke-width="1"/>
+<text x="68" y="118.9" font-size="11" fill="#5A6672" text-anchor="end">420</text>
+<line x1="78" y1="101.4" x2="736" y2="101.4" stroke="#E3E7EC" stroke-width="1"/>
+<text x="68" y="105.4" font-size="11" fill="#5A6672" text-anchor="end">440</text>
+<line x1="78" y1="87.9" x2="736" y2="87.9" stroke="#E3E7EC" stroke-width="1"/>
+<text x="68" y="91.9" font-size="11" fill="#5A6672" text-anchor="end">460</text>
+<line x1="78" y1="74.4" x2="736" y2="74.4" stroke="#E3E7EC" stroke-width="1"/>
+<text x="68" y="78.4" font-size="11" fill="#5A6672" text-anchor="end">480</text>
+<line x1="78" y1="61.0" x2="736" y2="61.0" stroke="#E3E7EC" stroke-width="1"/>
+<text x="68" y="65.0" font-size="11" fill="#5A6672" text-anchor="end">500</text>
+<line x1="78" y1="47.5" x2="736" y2="47.5" stroke="#E3E7EC" stroke-width="1"/>
+<text x="68" y="51.5" font-size="11" fill="#5A6672" text-anchor="end">520</text>
+<line x1="78" y1="34.0" x2="736" y2="34.0" stroke="#E3E7EC" stroke-width="1"/>
+<text x="68" y="38.0" font-size="11" fill="#5A6672" text-anchor="end">540</text>
+<line x1="78.0" y1="34" x2="78.0" y2="398" stroke="#F0F2F5" stroke-width="1"/>
+<text x="78.0" y="418" font-size="11" fill="#5A6672" text-anchor="middle">0</text>
+<line x1="172.0" y1="34" x2="172.0" y2="398" stroke="#F0F2F5" stroke-width="1"/>
+<text x="172.0" y="418" font-size="11" fill="#5A6672" text-anchor="middle">20</text>
+<line x1="266.0" y1="34" x2="266.0" y2="398" stroke="#F0F2F5" stroke-width="1"/>
+<text x="266.0" y="418" font-size="11" fill="#5A6672" text-anchor="middle">40</text>
+<line x1="360.0" y1="34" x2="360.0" y2="398" stroke="#F0F2F5" stroke-width="1"/>
+<text x="360.0" y="418" font-size="11" fill="#5A6672" text-anchor="middle">60</text>
+<line x1="454.0" y1="34" x2="454.0" y2="398" stroke="#F0F2F5" stroke-width="1"/>
+<text x="454.0" y="418" font-size="11" fill="#5A6672" text-anchor="middle">80</text>
+<line x1="548.0" y1="34" x2="548.0" y2="398" stroke="#F0F2F5" stroke-width="1"/>
+<text x="548.0" y="418" font-size="11" fill="#5A6672" text-anchor="middle">100</text>
+<line x1="642.0" y1="34" x2="642.0" y2="398" stroke="#F0F2F5" stroke-width="1"/>
+<text x="642.0" y="418" font-size="11" fill="#5A6672" text-anchor="middle">120</text>
+<line x1="736.0" y1="34" x2="736.0" y2="398" stroke="#F0F2F5" stroke-width="1"/>
+<text x="736.0" y="418" font-size="11" fill="#5A6672" text-anchor="middle">140</text>
+<line x1="78" y1="398" x2="736" y2="398" stroke="#8C99A6" stroke-width="1.4"/>
+<line x1="78" y1="34" x2="78" y2="398" stroke="#8C99A6" stroke-width="1.4"/>
+<text x="407" y="444" font-size="12" fill="#2B333D" text-anchor="middle">Speed (km/h)</text>
+<text x="18" y="216" font-size="12" fill="#2B333D" transform="rotate(-90 18 216)" text-anchor="middle">Stopping distance (m)</text>
+<polyline points="78.0,398.0 101.5,397.3 125.0,396.4 148.5,395.4 172.0,394.2 195.5,392.8 219.0,391.3 242.5,389.5 266.0,387.7 289.5,385.6 313.0,383.4 336.5,381.1 360.0,378.5 383.5,375.8 407.0,373.0 430.5,370.0 454.0,366.8 477.5,363.4 501.0,359.9 524.5,356.2 548.0,352.3 571.5,348.3 595.0,344.1 618.5,339.7 642.0,335.2 665.5,330.5 689.0,325.7 712.5,320.7 736.0,315.5" fill="none" stroke="#1F6F3F" stroke-width="2.4" stroke-linejoin="round"/>
+<polyline points="78.0,398.0 101.5,397.2 125.0,396.2 148.5,394.9 172.0,393.4 195.5,391.5 219.0,389.5 242.5,387.1 266.0,384.5 289.5,381.6 313.0,378.5 336.5,375.1 360.0,371.4 383.5,367.4 407.0,363.2 430.5,358.8 454.0,354.0 477.5,349.0 501.0,343.8 524.5,338.2 548.0,332.4 571.5,326.4 595.0,320.0 618.5,313.5 642.0,306.6 665.5,299.5 689.0,292.1 712.5,284.4 736.0,276.5" fill="none" stroke="#1F4E79" stroke-width="2.4" stroke-linejoin="round"/>
+<polyline points="78.0,398.0 101.5,397.2 125.0,395.9 148.5,394.1 172.0,392.0 195.5,389.3 219.0,386.3 242.5,382.8 266.0,378.8 289.5,374.5 313.0,369.6 336.5,364.4 360.0,358.7 383.5,352.5 407.0,345.9 430.5,338.9 454.0,331.4 477.5,323.5 501.0,315.1 524.5,306.3 548.0,297.1 571.5,287.4 595.0,277.3 618.5,266.7 642.0,255.7 665.5,244.2 689.0,232.4 712.5,220.0 736.0,207.2" fill="none" stroke="#8A6A1F" stroke-width="2.4" stroke-linejoin="round"/>
+<polyline points="78.0,398.0 101.5,396.9 125.0,395.0 148.5,392.1 172.0,388.4 195.5,383.8 219.0,378.3 242.5,372.0 266.0,364.7 289.5,356.6 313.0,347.5 336.5,337.6 360.0,326.8 383.5,315.2 407.0,302.6 430.5,289.2 454.0,274.9 477.5,259.6 501.0,243.6 524.5,226.6 548.0,208.7 571.5,190.0 595.0,170.4 618.5,149.8 642.0,128.5 665.5,106.2 689.0,83.0 712.5,59.0 736.0,34.0" fill="none" stroke="#8C2F2F" stroke-width="2.4" stroke-linejoin="round"/>
+<line x1="586" y1="48" x2="606" y2="48" stroke="#1F6F3F" stroke-width="2.4"/>
+<text x="613" y="52" font-size="11" fill="#2B333D">Dry asphalt (mu=0.8)</text>
+<line x1="586" y1="67" x2="606" y2="67" stroke="#1F4E79" stroke-width="2.4"/>
+<text x="613" y="71" font-size="11" fill="#2B333D">Wet asphalt (mu=0.5)</text>
+<line x1="586" y1="86" x2="606" y2="86" stroke="#8A6A1F" stroke-width="2.4"/>
+<text x="613" y="90" font-size="11" fill="#2B333D">Packed snow (mu=0.3)</text>
+<line x1="586" y1="105" x2="606" y2="105" stroke="#8C2F2F" stroke-width="2.4"/>
+<text x="613" y="109" font-size="11" fill="#2B333D">Ice (mu=0.15)</text>
+</svg>
